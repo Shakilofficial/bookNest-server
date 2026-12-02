@@ -2,4 +2,7 @@ node_modules
 dist
 coverage
 .vercel
+
+# env files
+!.env.example
 config.bat
